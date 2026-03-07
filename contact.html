@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(120deg, #01a0e2, #0056b3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .contact-card {
+      background: #fff;
+      padding: 30px 35px;
+      border-radius: 16px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .item {
+      background: #f6f8fb;
+      padding: 15px 18px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      transition: 0.3s;
+    }
+
+    .item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .label {
+      font-weight: 600;
+      color: #01a0e2;
+      margin-bottom: 5px;
+    }
+
+    .value {
+      color: #444;
+      font-size: 15px;
+      padding-left: 10px;
+    }
+
+    @media (max-width: 480px) {
+      .contact-card {
+        padding: 22px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="contact-card">
+
+    <h1>My Contact Details</h1>
+
+    <ul>
+
+      <li class="item">
+        <div class="label">📍 Address</div>
+        <div class="value">Aks Colony Pabahat road zirakpur Punjab</div>
+      </li>
+
+      <li class="item">
+        <div class="label">📞 Phone Number</div>
+        <div class="value">+91 8273916192</div>
+      </li>
+
+      <li class="item">
+        <div class="label">📧 Email</div>
+        <div class="value">shubhithakur2004@gmail.com</div>
+      </li>
+
+    </ul>
+
+  </div>
+
+</body>
+</html>
